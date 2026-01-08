@@ -1,0 +1,19 @@
+===== LOG CLEANUP REPORT =====
+Thu Jan  8 11:54:06 AM WAT 2026
+
+Archiving log files older than 7 days...
+cp: cannot open '/var/log/cloud-init-output.log' for reading: Permission denied
+find: ‘/var/log/private’: Permission denied
+find: ‘/var/log/unattended-upgrades’: Permission denied
+find: ‘/var/log/speech-dispatcher’: Permission denied
+find: ‘/var/log/sssd’: Permission denied
+cp: cannot open '/var/log/cloud-init.log' for reading: Permission denied
+find: ‘/var/log/gdm3’: Permission denied
+cp: cannot open '/var/log/nginx/error.log' for reading: Permission denied
+cp: cannot open '/var/log/nginx/access.log' for reading: Permission denied
+cp: cannot open '/var/log/vboxadd-install.log' for reading: Permission denied
+Cleanup completed.
+
+Backup archive created:
+-rw-rw-r-- 1 vboxuser vboxuser 18K Jan  8 11:54 log_backup_2026-01-08.tar.gz
+===== END OF REPORT =====
